@@ -1,0 +1,100 @@
+<resources>
+    <string name="app_name">KDS Account</string>
+    <string name="brand_title">KDS ACCOUNT</string>
+    <string name="brand_subtitle">KALAI DIGITAL SOLUTIONS • Offline v2</string>
+    <string name="action_add_customer">+ Add</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">டேஷ்போர்ட்</string>
+    <string name="nav_customers">வாடிக்கையாளர்</string>
+    <string name="nav_packages">பேக்கேஜ்</string>
+    <string name="nav_receipts">ரசீதுகள்</string>
+    <string name="nav_backup">பேக்கப்</string>
+
+    <!-- Dashboard -->
+    <string name="stat_total_customers">மொத்த வாடிக்கையாளர்கள்</string>
+    <string name="stat_paid_count">Paid (செலுத்தியோர்)</string>
+    <string name="stat_pending_count">Pending (நிலுவை)</string>
+    <string name="stat_disc_count">Disconnected (துண்டிப்பு)</string>
+    <string name="stat_paid_amount">வசூல் தொகை (Paid ₹)</string>
+    <string name="stat_pending_amount">நிலுவை தொகை (Pending ₹)</string>
+    <string name="daily_summary_title">தினசரி சுருக்கம் (Daily Summary)</string>
+    <string name="collection_progress_title">வசூல் முன்னேற்றம் (Collection Rate)</string>
+    <string name="quick_actions_title">விரைவு செயல்கள் (Quick Actions)</string>
+    <string name="btn_export_csv">Excel / CSV</string>
+    <string name="btn_export_pdf">PDF / Print</string>
+    <string name="btn_backup_json">Backup JSON</string>
+    <string name="btn_add_customer_full">+ புதிய வாடிக்கையாளர்</string>
+
+    <!-- Customers -->
+    <string name="customers_heading">வாடிக்கையாளர் பட்டியல்</string>
+    <string name="search_placeholder">தேடுக: பெயர், ஊர், போன், Box/Conn/VLAN/User ID...</string>
+    <string name="filter_all_villages">அனைத்து ஊர்கள்</string>
+    <string name="filter_all_services">அனைத்து சேவைகள்</string>
+    <string name="filter_all_status">அனைத்து நிலைகள்</string>
+    <string name="empty_customers_title">வாடிக்கையாளர்கள் இல்லை</string>
+    <string name="empty_customers_desc">புதிய வாடிக்கையாளரைச் சேர்க்க கீழே உள்ள + பொத்தானை அழுத்தவும்.</string>
+    <string name="empty_filter_title">பொருத்தமான பதிவுகள் இல்லை</string>
+    <string name="empty_filter_desc">தேடல் அல்லது வடிகட்டலை மாற்றி மீண்டும் முயற்சிக்கவும்.</string>
+
+    <!-- Form -->
+    <string name="form_add_title">புதிய வாடிக்கையாளர் சேர்க்க</string>
+    <string name="form_edit_title">வாடிக்கையாளர் திருத்த</string>
+    <string name="label_name">வாடிக்கையாளர் பெயர் *</string>
+    <string name="label_phone">WhatsApp போன் எண் *</string>
+    <string name="label_village">ஊர் பெயர் (Village) *</string>
+    <string name="label_service">சேவை வகை *</string>
+    <string name="label_box_no">பாக்ஸ் எண் (Box Number)</string>
+    <string name="label_conn_no">கனெக்ஷன் / லேண்ட்லைன் எண்</string>
+    <string name="label_user_id">இன்டர்நெட் User ID</string>
+    <string name="label_password">இன்டர்நெட் Password</string>
+    <string name="label_vlan_id">VLAN ID</string>
+    <string name="label_package">பேக்கேஜ் தேர்வு *</string>
+    <string name="label_bill_date">பில் தேதி (Bill Date)</string>
+    <string name="label_status">கட்டண நிலை (Status)</string>
+    <string name="label_pending_months">நிலுவை மாதங்கள்</string>
+    <string name="label_pay_mode">கட்டண முறை (Payment Mode)</string>
+    <string name="label_notes">குறிப்புகள் (Notes)</string>
+    <string name="btn_save">சேமிக்கவும்</string>
+    <string name="btn_cancel">ரத்து செய்</string>
+
+    <!-- Packages -->
+    <string name="packages_heading">பேக்கேஜ் மேலாண்மை</string>
+    <string name="label_pkg_name">பேக்கேஜ் பெயர் *</string>
+    <string name="label_pkg_price">விலை (₹) *</string>
+    <string name="label_pkg_days">செல்லுபடியாகும் நாட்கள்</string>
+    <string name="btn_add_pkg">+ பேக்கேஜ் சேர்</string>
+
+    <!-- Receipts -->
+    <string name="receipts_heading">WhatsApp ரசீது பதிவுகள்</string>
+    <string name="btn_export_receipts_csv">ரசீது CSV பதிவிறக்கம்</string>
+    <string name="btn_import_receipts_csv">CSV இறக்குமதி</string>
+    <string name="empty_receipts_title">ரசீது பதிவுகள் இல்லை</string>
+    <string name="empty_receipts_desc">வாடிக்கையாளருக்கு WhatsApp ரசீது அனுப்பும்போது இங்கே தானாகப் பதிவு ஆகும்.</string>
+
+    <!-- Backup -->
+    <string name="backup_heading">கோப்புறை அமைப்பு &amp; ஆஃப்லைன் பேக்கப்</string>
+    <string name="btn_restore_json">Restore JSON</string>
+    <string name="btn_save_pdf">PDF அறிக்கை சேமி</string>
+    <string name="btn_print_pdf">Print அறிக்கை</string>
+    <string name="logo_section_title">நிறுவனத்தின் லோகோ (Company Logo)</string>
+    <string name="btn_upload_logo">லோகோ தேர்ந்தெடுக்க</string>
+    <string name="btn_reset_logo">இயல்பு லோகோ</string>
+    <string name="danger_zone_title">அனைத்துத் தரவையும் நீக்கு (Reset)</string>
+    <string name="btn_clear_all">Clear All Data</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_brand_logo">KDS Company Logo</string>
+    <string name="cd_add_customer">Add new customer</string>
+    <string name="cd_call_customer">Call customer</string>
+    <string name="cd_whatsapp_receipt">Send WhatsApp receipt</string>
+    <string name="cd_edit_customer">Edit customer</string>
+    <string name="cd_delete_customer">Delete customer</string>
+    <string name="cd_toggle_paid">Toggle payment status</string>
+    <string name="cd_delete_package">Delete package</string>
+    <string name="cd_edit_package">Edit package</string>
+    <string name="cd_back">Go back</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_pick_date">Pick bill date</string>
+    <string name="cd_copy_credentials">Copy internet credentials</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "KDS Account",
+  "description": "Offline Cable TV and Internet billing, customer ledger, WhatsApp receipts, CSV/PDF export, and JSON backup app for Kalai Digital Solutions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
